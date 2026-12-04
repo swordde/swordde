@@ -1,22 +1,14 @@
-<h1 align="center">Hi , I'm Mithun aka swordde</h1>
-<h3 align="center">A passionate developer </h3>
+<h1 align="center">Hi , I'm swordde</h1>
+<h3 align="center">a guy </h3>
 
 <p align="center">
-<h1 align = "center"> I just code for fun
+<h1 align = "center"> just living his life.
   <h1>
 </p>
 
----
-
-### 🔧 Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=go,neovim,c,zig,git,bash,postgresql,jenkins,nodejs,python,js,html,css,firebase,github" />
-</p>
-
 
 
 ---
 
-### 🤝 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/Mithun%20M-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mithun-mn)  
+###
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=firefox)](https://swordde.github.io/thesauros/)
